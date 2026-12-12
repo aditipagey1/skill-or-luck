@@ -1,0 +1,60 @@
+# --- Project data (large; shared via drive, not git) ---
+data/synthetic/*
+!data/synthetic/.gitkeep
+data/ground_truth/*
+!data/ground_truth/.gitkeep
+!data/ground_truth/ground_truth.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+.python-version
+
+# --- Testing / coverage / tooling caches ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.numba_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Secrets / local config ---
+.env
+.env.*
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# --- LaTeX build artifacts ---
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/*.toc
+report/main.pdf
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
