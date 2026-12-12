@@ -1,0 +1,1 @@
+Hands needed for 80% power (one-sided, alpha = 0.05) for 7 winning heroes vs ref, log scale, from the formula with the true win rate and each estimator's sigma (bb per hand). Savings are small: on the main showcase the all-in adjustment cuts variance by 3.3% (only 0.5% of hands are all-in) and the card-luck control variate by 0.7% (profit-equity correlation 0.085).

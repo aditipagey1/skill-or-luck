@@ -1,0 +1,8 @@
+\paragraph{Problem 3 (all-in adjustment keeps the expected value).}
+Show that $\tilde X = e P - I$ on all-in hands (and $\tilde X = X$ otherwise) has $\mathbb{E}[\tilde X] = \mathbb{E}[X]$.
+
+\emph{Solution.} Let $\mathcal{F}$ be the information at the moment the all-in is called: both hands, the board so far, the pot $P$ and hero's investment $I$.
+No decisions remain, so $X = P\,W - I$, where $W \in \{0, \tfrac12, 1\}$ is hero's share of the pot after the remaining cards are dealt uniformly from the unseen deck.
+Then $\mathbb{E}[X \mid \mathcal{F}] = P\,\mathbb{E}[W \mid \mathcal{F}] - I = e P - I = \tilde X$, because $e$ is exactly hero's equity given $\mathcal{F}$.
+On other hands $\tilde X = X$. By the tower property, $\mathbb{E}[\tilde X] = \mathbb{E}[\mathbb{E}[X \mid \mathcal{F}]] = \mathbb{E}[X]$.
+(Pre-flop all-ins use a Monte Carlo estimate $\hat e$ with $\mathbb{E}[\hat e \mid \mathcal{F}] = e$, so the argument still holds.)

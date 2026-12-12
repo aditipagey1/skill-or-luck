@@ -1,0 +1,21 @@
+{
+  "seed": 1005,
+  "pilot_hands": 100000,
+  "R": 500,
+  "alpha": 0.05,
+  "power_target": 0.8,
+  "main_matchup": "o25_a70_b05_c07_vs_ref",
+  "matchups": [
+    "o25_a70_b05_c07_vs_ref",
+    "o25_a70_b05_c00_vs_ref",
+    "o25_a70_b20_c07_vs_ref",
+    "o55_a70_b05_c00_vs_ref",
+    "o55_a70_b05_c07_vs_ref",
+    "o55_a70_b20_c00_vs_ref",
+    "o55_a70_b20_c07_vs_ref"
+  ],
+  "power_check": "R samples drawn with replacement from the held-out hands at the formula n; one-sided z test; mu from ground_truth.csv",
+  "git_commit": "aab9df7",
+  "timestamp": "2026-12-11T17:36:45",
+  "data_source": "ground_truth"
+}

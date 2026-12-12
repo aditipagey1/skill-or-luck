@@ -1,0 +1,8 @@
+\paragraph{Problem 4 (the adjusted estimator has no larger variance).}
+Show that $\operatorname{Var}(\tilde X) \le \operatorname{Var}(X)$.
+
+\emph{Solution.} Define $\mathcal{F}$ as hero's information when the hand's decisions end (the all-in moment for all-in hands; the whole hand otherwise), so $\tilde X = \mathbb{E}[X \mid \mathcal{F}]$ by Problem 3.
+The law of total variance gives
+$\operatorname{Var}(X) = \mathbb{E}[\operatorname{Var}(X \mid \mathcal{F})] + \operatorname{Var}(\mathbb{E}[X \mid \mathcal{F}]) = \mathbb{E}[\operatorname{Var}(X \mid \mathcal{F})] + \operatorname{Var}(\tilde X) \ge \operatorname{Var}(\tilde X)$.
+The saving, $\mathbb{E}[\operatorname{Var}(X \mid \mathcal{F})]$, is the luck of the cards dealt after the all-in. It is non-zero only on all-in hands, so the gain grows with the all-in fraction.
+For the $n$ i.i.d.\ hands, $\operatorname{Var}(\bar{\tilde X}) = \operatorname{Var}(\tilde X)/n \le \operatorname{Var}(\bar X)$, so the hands needed scale down by $\operatorname{Var}(\tilde X)/\operatorname{Var}(X)$.
