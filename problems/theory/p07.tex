@@ -1,0 +1,7 @@
+\paragraph{Problem 7 (Monte Carlo samples for $\pm 1$ pp equity).}
+How many random run-outs make a Monte Carlo equity estimate accurate to $\pm 1$ percentage point with 95\% confidence?
+
+\emph{Solution.} Each run-out gives an outcome $W_j \in [0,1]$ with mean $p$ (the equity) and variance at most $p(1-p)$ (ties only lower it).
+The estimate $\hat p = \frac1n\sum_j W_j$ has standard error $\sqrt{p(1-p)/n}$, so a 95\% half-width of $e$ needs $n = z^2 p(1-p)/e^2$.
+The worst case $p = 0.5$ with $z = 1.96$, $e = 0.01$ gives $n = 1.96^2 \cdot 0.25 / 0.0001 \approx 9{,}604$.
+In our validation (Section~\ref{sec:engine}) this $n$ gave a mean absolute error of \res{eq_mc_mean_abs_err_pp} pp and an empirical coverage of \res{eq_mc_coverage_95} for the 95\% interval, as the theory predicts.

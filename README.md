@@ -10,6 +10,8 @@ We build a Monte Carlo heads-up no-limit hold'em simulator with parametrized bot
 python3.11 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt && pip install -e .
 pytest -q tests
+make p1-all                      # regenerate P1 results (~5 min)
+streamlit run app/streamlit_app.py   # dashboard + Skill or Luck? game
 ```
 
 ## Layout
