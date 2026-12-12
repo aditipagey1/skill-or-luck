@@ -1,0 +1,1 @@
+Per-hand profit of o25_a70_b05_c07_vs_ref vs ref (2,000,000 hands), bb per hand, symlog count axis, with a normal of the same mean and sd. Excess kurtosis 84.4: most hands move a blind or two, rare big pots dominate the variance.

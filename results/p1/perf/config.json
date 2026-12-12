@@ -1,0 +1,14 @@
+{
+  "seed": 1003,
+  "cpu": "Apple M2 Pro",
+  "cores": 10,
+  "python": "3.11.14",
+  "n_evals_numba": 1000000,
+  "n_evals_python": 50000,
+  "n_hands_1worker": 20000,
+  "n_hands_all_workers": 400000,
+  "note": "Numba timing excludes the first (compile) call; pure Python = NUMBA_DISABLE_JIT=1.",
+  "git_commit": "b6a17c7",
+  "timestamp": "2026-12-11T17:15:16",
+  "data_source": "engine"
+}

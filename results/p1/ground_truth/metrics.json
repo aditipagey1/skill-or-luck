@@ -1,0 +1,15 @@
+{
+  "gt_n_matchups": 17,
+  "gt_hands_total": 13000000,
+  "gt_sigma_bb_showcase": 9.01994631973773,
+  "gt_kurtosis_showcase": 84.40552998952273,
+  "gt_mirror_mu_bb100": -0.5439,
+  "gt_mirror_ci_lo_bb100": -1.835451914770858,
+  "gt_mirror_ci_hi_bb100": 0.7476519147708578,
+  "gt_mirror_ci_contains_0": 1,
+  "gt_mu_showcase_bb100": 8.232675,
+  "gt_mu_marginal_bb100": 3.50115,
+  "gt_allin_frac_showcase": 0.004575,
+  "gt_allin_adj_pvalue": 0.6925916983219914,
+  "gt_n_winners": 7
+}
