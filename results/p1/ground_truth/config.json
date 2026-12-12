@@ -1,0 +1,30 @@
+{
+  "master_seed_base": 1004,
+  "n_big": 2000000,
+  "n_zoo": 500000,
+  "chunk_size": 100000,
+  "version": "v1",
+  "showcase_clear": "o25_a70_b05_c07_vs_ref",
+  "showcase_marginal": "o25_a70_b20_c07_vs_ref",
+  "mirror": "mirror_vs_ref",
+  "game_pool_matchups": [
+    "o25_a30_b05_c00_vs_ref",
+    "o25_a30_b05_c07_vs_ref",
+    "o25_a30_b20_c00_vs_ref",
+    "o25_a30_b20_c07_vs_ref",
+    "o25_a70_b05_c00_vs_ref",
+    "o25_a70_b05_c07_vs_ref",
+    "o25_a70_b20_c07_vs_ref",
+    "o55_a30_b05_c00_vs_ref",
+    "o55_a30_b05_c07_vs_ref",
+    "o55_a30_b20_c00_vs_ref",
+    "o55_a30_b20_c07_vs_ref",
+    "o55_a70_b05_c00_vs_ref",
+    "o55_a70_b05_c07_vs_ref",
+    "o55_a70_b20_c00_vs_ref",
+    "o55_a70_b20_c07_vs_ref"
+  ],
+  "git_commit": "b6a17c7",
+  "timestamp": "2026-12-11T17:27:29",
+  "data_source": "ground_truth"
+}

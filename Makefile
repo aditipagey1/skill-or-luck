@@ -1,5 +1,5 @@
 p1-all:  ## P1: regenerate all P1 results from seeds
-	python experiments/p1/validate_equity.py && python experiments/p1/bench_perf.py && \
+	python -m sol.engine.equity && python experiments/p1/validate_equity.py && python experiments/p1/bench_perf.py && \
 	python experiments/p1/gen_ground_truth.py && python experiments/p1/e3_variance_reduction.py
 
 p2-all:  ## P2: rerun all P2 experiments on ground truth

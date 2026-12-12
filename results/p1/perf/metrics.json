@@ -1,0 +1,7 @@
+{
+  "perf_evals_per_sec_python": 109372,
+  "perf_evals_per_sec_numba": 5898348,
+  "perf_speedup_x": 53.9,
+  "perf_hands_per_sec": 41735,
+  "perf_hands_per_sec_1worker": 6365
+}

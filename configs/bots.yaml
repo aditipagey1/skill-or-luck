@@ -1,0 +1,21 @@
+# Bot zoo (p1.md task 1.3). Every hero plays against `ref`; `mirror` has ref's params (true mu = 0).
+# Hero names: o<open_pct> a<aggr> b<bluff> c<call_margin>, in percent.
+bots:
+  ref:    {open_pct: 0.50, aggr: 0.50, bluff: 0.12, call_margin: 0.03}
+  mirror: {open_pct: 0.50, aggr: 0.50, bluff: 0.12, call_margin: 0.03}
+  o25_a30_b05_c00: {open_pct: 0.25, aggr: 0.3, bluff: 0.05, call_margin: 0.0}
+  o25_a30_b05_c07: {open_pct: 0.25, aggr: 0.3, bluff: 0.05, call_margin: 0.07}
+  o25_a30_b20_c00: {open_pct: 0.25, aggr: 0.3, bluff: 0.2, call_margin: 0.0}
+  o25_a30_b20_c07: {open_pct: 0.25, aggr: 0.3, bluff: 0.2, call_margin: 0.07}
+  o25_a70_b05_c00: {open_pct: 0.25, aggr: 0.7, bluff: 0.05, call_margin: 0.0}
+  o25_a70_b05_c07: {open_pct: 0.25, aggr: 0.7, bluff: 0.05, call_margin: 0.07}
+  o25_a70_b20_c00: {open_pct: 0.25, aggr: 0.7, bluff: 0.2, call_margin: 0.0}
+  o25_a70_b20_c07: {open_pct: 0.25, aggr: 0.7, bluff: 0.2, call_margin: 0.07}
+  o55_a30_b05_c00: {open_pct: 0.55, aggr: 0.3, bluff: 0.05, call_margin: 0.0}
+  o55_a30_b05_c07: {open_pct: 0.55, aggr: 0.3, bluff: 0.05, call_margin: 0.07}
+  o55_a30_b20_c00: {open_pct: 0.55, aggr: 0.3, bluff: 0.2, call_margin: 0.0}
+  o55_a30_b20_c07: {open_pct: 0.55, aggr: 0.3, bluff: 0.2, call_margin: 0.07}
+  o55_a70_b05_c00: {open_pct: 0.55, aggr: 0.7, bluff: 0.05, call_margin: 0.0}
+  o55_a70_b05_c07: {open_pct: 0.55, aggr: 0.7, bluff: 0.05, call_margin: 0.07}
+  o55_a70_b20_c00: {open_pct: 0.55, aggr: 0.7, bluff: 0.2, call_margin: 0.0}
+  o55_a70_b20_c07: {open_pct: 0.55, aggr: 0.7, bluff: 0.2, call_margin: 0.07}
