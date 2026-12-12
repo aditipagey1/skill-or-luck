@@ -127,7 +127,7 @@ def main():
         "gt_mu_marginal_bb100": float(gt.set_index("matchup_id").loc[marginal].mu_bb100),
         "gt_allin_frac_showcase": float(s.allin_frac),
         "gt_allin_adj_pvalue": float(adj_p),
-        "gt_n_winners": int((gt.mu_bb100 > 0).sum()),
+        "gt_n_winners": int((gt[gt.matchup_id != "mirror_vs_ref"].mu_bb100 > 0).sum()),
     }
     print(metrics)
     save_result(

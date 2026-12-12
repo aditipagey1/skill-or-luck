@@ -1,0 +1,13 @@
+\section{Demo and human study}
+
+% --- P1: the app ---
+\subsection{The app}
+A Streamlit app has two pages. The \emph{dashboard} lets the reader set a true win rate, a standard deviation, a number of hands and a bankroll, and shows 20 simulated bankroll paths, the 95\% range of the observed win rate narrowing with the number of hands, the hands needed for 80\% power and the risk of ruin.
+
+The \emph{Skill or Luck?} game asks participants to judge real simulated players. After an anonymous consent step, each of 10 rounds picks a random hero and a random sample size (1,000, 10,000 or 50,000 hands), takes a random run of consecutive hands from that hero's ground truth, and shows only the cumulative-profit curve.
+The participant states the probability that the player is a long-run winner. The answer screen then reveals the true win rate, the Bayesian posterior $P(\mu > 0 \mid \text{data})$ and both Brier scores.
+The posterior uses a normal prior fitted to the true win rates of the heroes in the game and the sample standard deviation of the hands shown, so it sees nothing the participant does not.
+The mirror bot and heroes with $|\mu| < 1$\bbh{} are excluded so that every round has a clear answer.
+Each answer is stored as one row (participant token, round, sample size, observed and true win rate, the participant's probability and the posterior's).
+
+% --- P2: H1 analysis goes here ---

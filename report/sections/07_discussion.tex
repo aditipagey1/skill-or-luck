@@ -1,0 +1,10 @@
+\section{Discussion}
+
+% --- P1: engine limitations ---
+\paragraph{Limits of the simulator.}
+Our players are rule-based bots with a small action set (fold, call, half-pot, pot, all-in) and at most three raises per street, so they are far simpler than human or solver play. Two consequences matter for the statistics.
+First, all-ins are rare, which limits the all-in adjustment; the size of this gain depends on the game, not on the method.
+Second, stacks reset to 100\,bb every hand, so hands are independent. This makes the ground truth clean, but real sessions have changing stacks and opponents who adapt, which add dependence that block methods would need to handle.
+Each bot's equity estimate uses a random opponent hand rather than a model of the opponent's range, so the zoo spans styles more than skill levels.
+
+% --- P2: transfer to A/B tests and fund evaluation goes here ---
