@@ -1,0 +1,11 @@
+{
+  "eq_mc_max_abs_err_pp": 1.544989671811836,
+  "eq_mc_samples": 9604,
+  "eval_5card_category_check_passed": 1,
+  "eq_mc_mean_abs_err_pp": 0.30414859409028533,
+  "eq_mc_coverage_95": 0.9466666666666667,
+  "eq_mc_coverage_mc_se": 0.012972906239401267,
+  "eq_preflop_aa_kk": 0.8125548967940273,
+  "eq_preflop_aks_qq": 0.46214457245909607,
+  "eq_preflop_72o_aa": 0.12577556321774638
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 1001,
+  "n_spots": 300,
+  "n_mc": 9604,
+  "z": 1.96,
+  "git_commit": "b02edb0",
+  "timestamp": "2026-12-11T16:54:46",
+  "data_source": "engine"
+}

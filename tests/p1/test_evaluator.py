@@ -1,33 +1,17 @@
 import numpy as np
 import pytest
-from numba import njit
 from treys import Card, Evaluator
 
 from sol.engine.cards import parse, show
-from sol.engine.evaluator import evaluate
+from sol.engine.evaluator import EXPECTED_5CARD_COUNTS, category_counts_5card, evaluate
 
 
 def ev(s):
     return evaluate(np.array(parse(s), dtype=np.int64))
 
 
-@njit(cache=True)
-def _category_counts_5():
-    counts = np.zeros(9, np.int64)
-    h = np.empty(5, np.int64)
-    for a in range(52):
-        for b in range(a + 1, 52):
-            for c in range(b + 1, 52):
-                for d in range(c + 1, 52):
-                    for e in range(d + 1, 52):
-                        h[0], h[1], h[2], h[3], h[4] = a, b, c, d, e
-                        counts[evaluate(h) >> 20] += 1
-    return counts
-
-
 def test_exhaustive_5card_category_counts():
-    expected = [1_302_540, 1_098_240, 123_552, 54_912, 10_200, 5_108, 3_744, 624, 40]
-    assert _category_counts_5().tolist() == expected
+    assert category_counts_5card().tolist() == EXPECTED_5CARD_COUNTS
 
 
 # (better, worse) or (a, b, "=") for a split

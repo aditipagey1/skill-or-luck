@@ -100,3 +100,21 @@ def evaluate(cards):
 
 def category(score):
     return int(score) >> 20
+
+
+EXPECTED_5CARD_COUNTS = [1_302_540, 1_098_240, 123_552, 54_912, 10_200, 5_108, 3_744, 624, 40]
+
+
+@njit(cache=True)
+def category_counts_5card():
+    """Category counts over all C(52,5) = 2,598,960 five-card hands."""
+    counts = np.zeros(9, np.int64)
+    h = np.empty(5, np.int64)
+    for a in range(52):
+        for b in range(a + 1, 52):
+            for c in range(b + 1, 52):
+                for d in range(c + 1, 52):
+                    for e in range(d + 1, 52):
+                        h[0], h[1], h[2], h[3], h[4] = a, b, c, d, e
+                        counts[evaluate(h) >> 20] += 1
+    return counts
