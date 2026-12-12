@@ -1,0 +1,27 @@
+# Contract 2 (common.md section 9): every number the report uses. Change only via notes/shared/decisions.md.
+experiments:
+  eq_validation: {owner: p1, figure: null,
+    keys: [eq_mc_max_abs_err_pp, eq_mc_samples, eval_5card_category_check_passed]}
+  perf:          {owner: p1, figure: null,
+    keys: [perf_evals_per_sec_python, perf_evals_per_sec_numba, perf_speedup_x, perf_hands_per_sec]}
+  ground_truth:  {owner: p1, figure: fig_ground_truth,
+    keys: [gt_n_matchups, gt_hands_total, gt_sigma_bb_showcase, gt_kurtosis_showcase, gt_mirror_mu_bb100]}
+  e3_variance_reduction: {owner: p1, figure: fig_e3_variance_reduction,
+    keys: [e3_allin_frac, e3_sigma_raw_bb, e3_sigma_allin_bb, e3_sigma_cv_bb, e3_sigma_both_bb,
+           e3_var_red_allin_pct, e3_var_red_both_pct, e3_n_raw, e3_n_both, e3_unbiased_pvalue]}
+  e1_power:      {owner: p2, figure: fig_e1_power,
+    keys: [e1_n_formula_mu5, e1_n_empirical_mu5, e1_sigma_bb]}
+  e2_coverage:   {owner: p2, figure: fig_e2_coverage,
+    keys: [e2_cov_clt_1k, e2_cov_t_1k, e2_cov_boot_1k, e2_cov_block_1k,
+           e2_cov_clt_100k, e2_cov_boot_100k, e2_mc_se]}
+  e4_peeking_sprt: {owner: p2, figure: fig_e4_peeking,
+    keys: [e4_typeI_k1, e4_typeI_k10, e4_typeI_k100, e4_sprt_typeI, e4_sprt_power,
+           e4_sprt_mean_n_ratio]}
+  e5_bayes_ppv:  {owner: p2, figure: fig_e5_ppv,
+    keys: [e5_ppv_n10k, e5_ppv_n100k, e5_tau_true_bb100, e5_tau_eb_bb100]}
+  e6_ruin:       {owner: p2, figure: fig_e6_ruin,
+    keys: [e6_ruin_sim_B1000, e6_ruin_formula_B1000, e6_bankroll_5pct_bb]}
+  e7_combined:   {owner: p2, figure: fig_e7_combined,
+    keys: [e7_n_raw_fixed, e7_n_best, e7_speedup_x]}
+  h1_human:      {owner: p2, figure: fig_h1_human,
+    keys: [h1_n_participants, h1_n_rounds, h1_brier_human, h1_brier_posterior, h1_pvalue]}

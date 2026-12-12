@@ -1,0 +1,9 @@
+# One master seed per experiment (common.md section 4). P2 adds theirs below.
+p1:
+  eq_validation: 1001
+  preflop_table: 1002
+  perf: 1003
+  ground_truth: 1004
+  e3_variance_reduction: 1005
+  game: 1006
+p2: {}
